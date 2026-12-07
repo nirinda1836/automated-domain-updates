@@ -50,4 +50,4 @@ automated-domain-updates/
 **Komara Nirinda**
 * **GitHub:** [@nirinda1836](https://github.com)
 * **LinkedIn:** [Komara Nirinda](https://linkedin.com)
-* **LeetCode:** [nirinda](https://leetcode.com)
+* **LeetCode:** [[nirinda](https://leetcode.com/u/nirinda/)]
